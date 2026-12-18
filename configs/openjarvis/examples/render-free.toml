@@ -1,0 +1,25 @@
+# Configuración ligera para Render Free (512 MB): chat simple con Gemini,
+# sin telemetría, trazas ni MCP en el arranque.
+[engine]
+default = "cloud"
+
+[intelligence]
+default_model = "gemini-3.5-flash-lite"
+
+[agent]
+default_agent = "simple"
+
+[server]
+host = "0.0.0.0"
+port = 10000
+agent = "simple"
+model = "gemini-3.5-flash-lite"
+
+[telemetry]
+enabled = false
+
+[traces]
+enabled = false
+
+[mcp]
+enabled = false
