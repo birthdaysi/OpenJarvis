@@ -9,7 +9,7 @@ python3 -u -c "import openjarvis.cli; print('import openjarvis.cli ok')"
 echo IMPORT2_EXIT:$?
 python3 -u - <<'PY' &
 import json, os, time, urllib.request, urllib.error
-time.sleep(8)
+time.sleep(90)
 body = json.dumps({"model": "gemini-3.5-flash-lite", "messages": [{"role": "user", "content": "Responde solo: OK"}], "max_tokens": 16}).encode()
 req = urllib.request.Request("http://127.0.0.1:10000/v1/chat/completions", data=body, headers={"Authorization": "Bearer " + os.environ.get("OPENJARVIS_API_KEY", ""), "Content-Type": "application/json"})
 try:
